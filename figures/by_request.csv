@@ -1,0 +1,4 @@
+request,method,records,visitors
+/cafe,GET,30000,30000
+/cafe/menu.php,GET,15085,15085
+/cafe/processOrder.php,POST,11444,7619

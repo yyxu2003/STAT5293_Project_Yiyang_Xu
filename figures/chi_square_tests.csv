@@ -1,0 +1,5 @@
+test,chi2,df,p_value
+conversion by country (top 10),7.9,9,0.544
+conversion by device,1.1,3,0.788
+hour of first order uniform,11.6,23,0.976
+weekday of first order uniform,1.9,6,0.926

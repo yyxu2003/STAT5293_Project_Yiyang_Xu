@@ -1,0 +1,28 @@
+[project]
+name = "clickstream"
+version = "0.1.0"
+description = "Simulated cafe clickstream logs with geolocation (STAT5293G final project)"
+requires-python = ">=3.10"
+dependencies = [
+    "faker>=20.0",
+    "geoip2>=4.7",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.15.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
