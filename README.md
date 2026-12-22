@@ -9,7 +9,10 @@
 | `plot_test.py` | Template example: clicks per day by country → `country_day.png` |
 | `queries/cloudwatch_queries.md` | All CloudWatch Logs Insights queries (P6, dashboard, trends) |
 | `figures/` | Output of `analyze_logs.py` |
-| `STAT5293_FinalReport_Yiyang_Xu.docx/.pdf` | Report |
+| `STAT5293_FinalReport_Yiyang_Xu.pdf` / `.docx` | Final report (with lab screenshots) |
+| `screenshots/` | Lab screenshots (P2–P7), Account ID 9109-4195-0626 |
+| `setup/` | Corrected `httpd.conf`, P3 setup script, P6/P7 CLI script (saved queries + cafe-dashboard) |
+| `STAT5293_Project_Yiyang_Xu.gz` | Archive: report, modified generator, generated log |
 
 ## Reproduce on Cloud9
 
